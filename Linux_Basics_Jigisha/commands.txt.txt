@@ -1,0 +1,184 @@
+
+jigi@LAPTOP-8AVP8QJL:~$ mkdir test_dir
+jigi@LAPTOP-8AVP8QJL:~$ ls
+downloads  test_dir
+jigi@LAPTOP-8AVP8QJL:~$ cd test_dir
+jigi@LAPTOP-8AVP8QJL:~/test_dir$ touch example.txt
+jigi@LAPTOP-8AVP8QJL:~/test_dir$ ls
+example.txt
+jigi@LAPTOP-8AVP8QJL:~/test_dir$ mv example.txt renamed_example.txt
+jigi@LAPTOP-8AVP8QJL:~/test_dir$ ls
+renamed_example.txt
+jigi@LAPTOP-8AVP8QJL:~/test_dir$ cat /etc/passwd
+root:x:0:0:root:/root:/bin/bash
+daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin
+bin:x:2:2:bin:/bin:/usr/sbin/nologin
+sys:x:3:3:sys:/dev:/usr/sbin/nologin
+sync:x:4:65534:sync:/bin:/bin/sync
+games:x:5:60:games:/usr/games:/usr/sbin/nologin
+man:x:6:12:man:/var/cache/man:/usr/sbin/nologin
+lp:x:7:7:lp:/var/spool/lpd:/usr/sbin/nologin
+mail:x:8:8:mail:/var/mail:/usr/sbin/nologin
+news:x:9:9:news:/var/spool/news:/usr/sbin/nologin
+uucp:x:10:10:uucp:/var/spool/uucp:/usr/sbin/nologin
+proxy:x:13:13:proxy:/bin:/usr/sbin/nologin
+www-data:x:33:33:www-data:/var/www:/usr/sbin/nologin
+backup:x:34:34:backup:/var/backups:/usr/sbin/nologin
+list:x:38:38:Mailing List Manager:/var/list:/usr/sbin/nologin
+irc:x:39:39:ircd:/run/ircd:/usr/sbin/nologin
+_apt:x:42:65534::/nonexistent:/usr/sbin/nologin
+nobody:x:65534:65534:nobody:/nonexistent:/usr/sbin/nologin
+systemd-network:x:998:998:systemd Network Management:/:/usr/sbin/nologin
+systemd-timesync:x:996:996:systemd Time Synchronization:/:/usr/sbin/nologin
+dhcpcd:x:100:65534:DHCP Client Daemon,,,:/usr/lib/dhcpcd:/bin/false
+messagebus:x:101:101::/nonexistent:/usr/sbin/nologin
+syslog:x:102:102::/nonexistent:/usr/sbin/nologin
+systemd-resolve:x:991:991:systemd Resolver:/:/usr/sbin/nologin
+uuidd:x:103:103::/run/uuidd:/usr/sbin/nologin
+landscape:x:104:105::/var/lib/landscape:/usr/sbin/nologin
+polkitd:x:990:990:User for polkitd:/:/usr/sbin/nologin
+jigi:x:1000:1000:,,,:/home/jigi:/bin/bash
+jigi@LAPTOP-8AVP8QJL:~/test_dir$ head -5 /etc/passwd
+root:x:0:0:root:/root:/bin/bash
+daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin
+bin:x:2:2:bin:/bin:/usr/sbin/nologin
+sys:x:3:3:sys:/dev:/usr/sbin/nologin
+sync:x:4:65534:sync:/bin:/bin/sync
+jigi@LAPTOP-8AVP8QJL:~/test_dir$ tail -5 /etc/passwd
+systemd-resolve:x:991:991:systemd Resolver:/:/usr/sbin/nologin
+uuidd:x:103:103::/run/uuidd:/usr/sbin/nologin
+landscape:x:104:105::/var/lib/landscape:/usr/sbin/nologin
+polkitd:x:990:990:User for polkitd:/:/usr/sbin/nologin
+jigi:x:1000:1000:,,,:/home/jigi:/bin/bash
+jigi@LAPTOP-8AVP8QJL:~/test_dir$ grep -n "root" /etc/passwd
+1:root:x:0:0:root:/root:/bin/bash
+jigi@LAPTOP-8AVP8QJL:~/test_dir$ sudo apt update
+Hit:1 http://archive.ubuntu.com/ubuntu noble InRelease
+Get:2 http://archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+Get:3 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+Get:4 http://archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+Get:5 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1597 kB]
+Get:6 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1318 kB]
+Get:7 http://archive.ubuntu.com/ubuntu noble-updates/main Translation-en [336 kB]
+Get:8 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Components [189 kB]
+Get:9 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 c-n-f Metadata [17.7 kB]
+Get:10 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1760 kB]
+Get:11 http://archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [365 kB]
+Get:12 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Components [389 kB]
+Get:13 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 c-n-f Metadata [34.9 kB]
+Get:14 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2151 kB]
+Get:15 http://archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [488 kB]
+Get:16 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Components [212 B]
+Get:17 http://archive.ubuntu.com/ubuntu noble-updates/restricted amd64 c-n-f Metadata [456 B]
+Get:18 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Packages [50.7 kB]
+Get:19 http://archive.ubuntu.com/ubuntu noble-updates/multiverse Translation-en [15.2 kB]
+Get:20 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Components [940 B]
+Get:21 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 c-n-f Metadata [656 B]
+Get:22 http://archive.ubuntu.com/ubuntu noble-backports/main amd64 Packages [64.9 kB]
+Get:23 http://archive.ubuntu.com/ubuntu noble-backports/main Translation-en [9172 B]
+Get:24 http://archive.ubuntu.com/ubuntu noble-backports/main amd64 Components [5752 B]
+Get:25 http://archive.ubuntu.com/ubuntu noble-backports/main amd64 c-n-f Metadata [368 B]
+Get:26 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 Packages [34.8 kB]
+Get:27 http://archive.ubuntu.com/ubuntu noble-backports/universe Translation-en [18.6 kB]
+Get:28 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 Components [12.6 kB]
+Get:29 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 c-n-f Metadata [1588 B]
+Get:30 http://archive.ubuntu.com/ubuntu noble-backports/restricted amd64 Components [212 B]
+Get:31 http://archive.ubuntu.com/ubuntu noble-backports/multiverse amd64 Packages [748 B]
+Get:32 http://archive.ubuntu.com/ubuntu noble-backports/multiverse Translation-en [340 B]
+Get:33 http://archive.ubuntu.com/ubuntu noble-backports/multiverse amd64 Components [212 B]
+Get:34 http://security.ubuntu.com/ubuntu noble-security/main Translation-en [261 kB]
+Get:35 http://security.ubuntu.com/ubuntu noble-security/main amd64 Components [55.0 kB]
+Get:36 http://security.ubuntu.com/ubuntu noble-security/main amd64 c-n-f Metadata [11.9 kB]
+Get:37 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1292 kB]
+Get:38 http://security.ubuntu.com/ubuntu noble-security/universe Translation-en [275 kB]
+Get:39 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Components [76.8 kB]
+Get:40 http://security.ubuntu.com/ubuntu noble-security/universe amd64 c-n-f Metadata [24.2 kB]
+Get:41 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [1983 kB]
+Get:42 http://security.ubuntu.com/ubuntu noble-security/restricted Translation-en [453 kB]
+Get:43 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Components [212 B]
+Get:44 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 c-n-f Metadata [444 B]
+Get:45 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Packages [54.3 kB]
+Get:46 http://security.ubuntu.com/ubuntu noble-security/multiverse Translation-en [13.5 kB]
+Get:47 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Components [208 B]
+Get:48 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 c-n-f Metadata [468 B]
+Fetched 13.7 MB in 18s (764 kB/s)
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+311 packages can be upgraded. Run 'apt list --upgradable' to see them.
+jigi@LAPTOP-8AVP8QJL:~/test_dir$ sudo apt install zip unzip
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+The following packages were automatically installed and are no longer required:
+  libdrm-nouveau2 libdrm-radeon1 libgl1-amber-dri
+  libglapi-mesa libllvm17t64 libxcb-dri2-0
+Use 'sudo apt autoremove' to remove them.
+The following NEW packages will be installed:
+  unzip zip
+0 upgraded, 2 newly installed, 0 to remove and 311 not upgraded.
+Need to get 176 kB/350 kB of archives.
+After this operation, 933 kB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 zip amd64 3.0-13ubuntu0.3 [176 kB]
+Fetched 176 kB in 2s (92.5 kB/s)
+Selecting previously unselected package unzip.
+(Reading database ... 65165 files and directories currently installed.)
+Preparing to unpack .../unzip_6.0-28ubuntu4.1_amd64.deb ...
+Unpacking unzip (6.0-28ubuntu4.1) ...
+Selecting previously unselected package zip.
+Preparing to unpack .../zip_3.0-13ubuntu0.3_amd64.deb ...
+Unpacking zip (3.0-13ubuntu0.3) ...
+Setting up unzip (6.0-28ubuntu4.1) ...
+Setting up zip (3.0-13ubuntu0.3) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+jigi@LAPTOP-8AVP8QJL:~/test_dir$ zip -r test_dir.zip test_dir
+        zip warning: name not matched: test_dir
+
+zip error: Nothing to do! (try: zip -r test_dir.zip . -i test_dir)
+jigi@LAPTOP-8AVP8QJL:~/test_dir$ cd ..
+jigi@LAPTOP-8AVP8QJL:~$ zip -r test_dir.zip test_dir
+  adding: test_dir/ (stored 0%)
+  adding: test_dir/renamed_example.txt (stored 0%)
+jigi@LAPTOP-8AVP8QJL:~$ ls
+downloads  test_dir  test_dir.zip
+jigi@LAPTOP-8AVP8QJL:~$ unzip test_dir.zip -d unzipped_dir
+Archive:  test_dir.zip
+   creating: unzipped_dir/test_dir/
+ extracting: unzipped_dir/test_dir/renamed_example.txt
+jigi@LAPTOP-8AVP8QJL:~$ ls
+downloads  test_dir  test_dir.zip  unzipped_dir
+
+jigi@LAPTOP-8AVP8QJL:~$ wget https://www.w3.org/Icons/w3c_main.png
+--2026-12-24 05:02:02--  https://www.w3.org/Icons/w3c_main.png
+Resolving www.w3.org (www.w3.org)... 104.18.22.19, 104.18.23.19, 2606:4700:83b1:741c:87fe:498:19e3:8f51
+Connecting to www.w3.org (www.w3.org)|104.18.22.19|:443... connected.
+HTTP request sent, awaiting response... 301 Moved Permanently
+Location: https://www.w3.org/assets/logos/w3c-2025-transitional/w3c-full-315x48.png [following]
+--2026-12-24 05:02:02--  https://www.w3.org/assets/logos/w3c-2025-transitional/w3c-full-315x48.png
+Reusing existing connection to www.w3.org:443.
+HTTP request sent, awaiting response... 200 OK
+Length: 7816 (7.6K) [image/png]
+Saving to: ‘w3c_main.png’
+
+w3c_main.png    100%[=======>]   7.63K  --.-KB/s    in 0.001s
+
+2026-12-24 05:02:03 (11.2 MB/s) - ‘w3c_main.png’ saved [7816/7816]
+
+jigi@LAPTOP-8AVP8QJL:~$ ls
+downloads  test_dir  test_dir.zip  unzipped_dir  w3c_main.png
+jigi@LAPTOP-8AVP8QJL:~$ touch secure.txt
+jigi@LAPTOP-8AVP8QJL:~$ ls
+downloads   test_dir      unzipped_dir
+secure.txt  test_dir.zip  w3c_main.png
+jigi@LAPTOP-8AVP8QJL:~$ chmod 444 secure.txt
+jigi@LAPTOP-8AVP8QJL:~$ ls -l
+total 20
+lrwxrwxrwx 1 jigi jigi   32 Dec 17  2025 downloads -> '/mnt/c/Users/Jigisha V/Downloads'
+-r--r--r-- 1 jigi jigi    0 Dec 24 05:19 secure.txt
+drwxr-xr-x 2 jigi jigi 4096 Dec 24 04:44 test_dir
+-rw-r--r-- 1 jigi jigi  352 Dec 24 04:55 test_dir.zip
+drwxr-xr-x 3 jigi jigi 4096 Dec 24 05:05 unzipped_dir
+-rw-r--r-- 1 jigi jigi 7816 Oct 24  2025 w3c_main.png
+jigi@LAPTOP-8AVP8QJL:~$ export MY_VAR="Hello, Linux!"
+jigi@LAPTOP-8AVP8QJL:~$ echo $MY_VAR
+Hello, Linux!
